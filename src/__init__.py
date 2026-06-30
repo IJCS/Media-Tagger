@@ -1,0 +1,1 @@
+"""Media Tagger — src package."""
